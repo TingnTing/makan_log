@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "id": "1776492125020",
+      "timestamp": "2026-04-18T06:02:05.020Z",
+      "meal": "Carrot",
+      "calories": 0,
+      "sugar_g": 0,
+      "vitC_mg": 0,
+      "vitE_mg": 0,
+      "processed_score": 3,
+      "skin_score": 2,
+      "skin_rating": 3
+    }
+  ]
+}
